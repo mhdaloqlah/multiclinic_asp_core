@@ -1,0 +1,135 @@
+﻿@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor Accessor
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] ClinicWebApp</title>
+
+  <!-- Vendor CSS Files -->
+  <link href="~/vendor/aos/aos.css" rel="stylesheet">
+  <link href="/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="~/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="~/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="~/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="~/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="~/css/style.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/ClinicWebApp.styles.css" asp-append-version="true" />
+    
+    <style>
+        .container {
+            overflow-x: auto;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
+
+  <!-- ======= Header ======= -->
+  <header id="header" style="background-color:midnightblue;color: #a4d1e4;">
+    <div class="d-flex flex-column">
+
+      <div class="profile">
+          <a id="profile" asp-route-id="@Accessor.HttpContext.Session.GetString("userId")" asp-action="EditProfile" asp-controller="Users">
+
+        
+                <img src="~/images/@Accessor.HttpContext.Session.GetString("photo")" alt="" class="img-fluid rounded-circle"></a>
+        <h1 class="text-light"><a href="index.html">
+                    @Accessor.HttpContext.Session.GetString("username")
+
+        </a></h1>
+        <div class="social-links mt-3 text-center">
+          <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
+          <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
+          <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
+          <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
+          <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+        </div>
+      </div>
+      
+      <nav id="navbar" class="nav-menu navbar">
+        <ul>
+            
+
+                    @if (Accessor.HttpContext.Session.GetString("adminId") != null)
+                    {
+                        <li><a asp-action="Index" asp-controller="" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Dashboards</span></a></li>
+
+                        <li><a asp-action="Index" asp-controller="Clinics"><i class="bx bx-book-content"></i> <span>Clinics</span></a></li>
+
+                        <li><a asp-action="Index" asp-controller="AdminAccounts"><i class="bx bx-book-content"></i> <span>Admin Accounts</span></a></li>
+                    
+                        <li><a asp-action="logout" asp-controller="AdminAccounts" class="nav-link scrollto active"><i class="bi bi-box-arrow-right"></i> <span>Logout</span></a></li>
+
+                    }
+                    else if (Accessor.HttpContext.Session.GetString("userId") != null)
+                    {
+                        <li><a asp-action="Index" asp-controller="Users" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Users</span></a></li>
+
+                        <li><a asp-action="Index" asp-controller="Departments"><i class="bx bx-server"></i> <span>Departments</span></a></li>
+
+                          <li><a asp-action="Index" asp-controller="Designations"><i class="bx bx-book-content"></i> <span>Designations</span></a></li>
+
+                        <li><a asp-action="Index" asp-controller="Services"><i class="bx bx-server"></i> <span>Services</span></a></li>
+
+                        <li><a asp-action="Index" asp-controller="Rooms"><i class="bx bx-server"></i> <span>Rooms</span></a></li>
+
+                        <li><a asp-action="Search" asp-controller="Patients"><i class="bx bx-server"></i> <span>Patients</span></a></li>
+
+                        <li><a asp-action="DailyAppointment" asp-controller="Appointments"><i class="bx bx-server"></i> <span>Appointments</span></a></li>
+                      
+                        <li><a asp-action="DoctorTreatment" asp-controller="Treatments"><i class="bx bx-server"></i> <span>My Treatments</span></a></li>
+
+
+                        <li><a asp-action="logout" asp-controller="Users" class="nav-link scrollto active"><i class="bi bi-box-arrow-right"></i> <span>Logout</span></a></li>
+
+                    }
+
+                </ul>
+      </nav><!-- .nav-menu -->
+    </div>
+  </header><!-- End Header -->
+
+    <div id="main" style="font-size:14px;width:auto" class="container">
+      
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+   
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="~/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="~/vendor/aos/aos.js"></script>
+  <script src="~/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="~/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="~/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="~/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="~/vendor/typed.js/typed.min.js"></script>
+  <script src="~/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="~/vendor/php-email-form/validate.js"></script>
+
+	<!-- Template Main JS File -->
+	<script src="~/js/custome.js" asp-append-version="true"></script>
+
+  <script src="~/js/main.js"  asp-append-version="true"></script>
+	<script src="~/lib/jquery/dist/jquery.min.js"></script>
+	<script src="~/lib/jquery/dist/jquery.js"></script>
+ <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.js"></script>
+	<script src="~/lib/bootstrap/dist/js/bootstrap.esm.min.js"></script>
+	<script src="~/lib/bootstrap/dist/js/bootstrap.esm.js"></script>
+	<script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+	<script src="~/lib/bootstrap/dist/js/bootstrap.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

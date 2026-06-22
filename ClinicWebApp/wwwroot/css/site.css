@@ -1,0 +1,27 @@
+@font-face {
+  font-family: Cairo;
+  font-size: 14px;
+  src: url('../fonts/static/Cairo-Regular.ttf');
+}
+
+html {
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+  background-image: url('../images/img_back.jpg');
+  background-repeat:no-repeat;
+  background-size:contain;
+  
+}

@@ -1,0 +1,123 @@
+﻿@model Patient
+
+@{
+    ViewData["Title"] = "Create";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+<h1>Create</h1>
+
+<h4>Patient</h4>
+<hr />
+<div class="row">
+    
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="row">
+            <div class="col-4 form-floating mb-3 p-2">
+
+                <input asp-for="FirstName" height="50px" class="form-control" />
+                <label asp-for="FirstName" class="control-label"></label>
+                <span asp-validation-for="FirstName" class="text-danger"></span>
+            </div>
+            <div class="col-4 form-floating mb-3 p-2">
+                <input asp-for="MiddleName" class="form-control" />
+                <label asp-for="MiddleName" class="control-label"></label>
+
+                <span asp-validation-for="MiddleName" class="text-danger"></span>
+            </div>
+            <div class="col-4 form-floating mb-3 p-2">
+                <input asp-for="LastEname" class="form-control" />
+                <label asp-for="LastEname" class="control-label"></label>
+                <span asp-validation-for="LastEname" class="text-danger"></span>
+            </div>
+            </div>
+            
+            <div class="row">
+            <div class="col-4 form-floating mb-3 p-2">
+                <input asp-for="BirthDate" class="form-control" />            
+                <label asp-for="BirthDate" class="control-label"></label>
+
+                <span asp-validation-for="BirthDate" class="text-danger"></span>
+            </div>
+            <div class="col-4 form-floating mb-3 p-2">
+                <select asp-for="Gender" class="form-select" asp-items="ViewBag.Gender"></select>
+                <label asp-for="Gender" class="control-label"></label>
+                <span asp-validation-for="Gender" class="text-danger"></span>
+            </div>
+
+            <div class="col-4 form-floating mb-3 p-2">
+                <select asp-for="Nationality" class="form-select" asp-items="ViewBag.Nationality"></select>
+                <label asp-for="Nationality" class="control-label"></label>
+                <span asp-validation-for="Nationality" class="text-danger"></span>
+            </div>
+            </div>
+
+            <div class="row">
+            <div class="col-4 form-floating mb-3 p-2">
+                <input asp-for="Proof_of_identity" class="form-control" />
+                <label asp-for="Proof_of_identity" class="control-label"></label>
+                <span asp-validation-for="Proof_of_identity" class="text-danger"></span>
+            </div>
+            <div class="col-4 form-floating mb-3 p-2">
+                <input asp-for="ContactNumber1" class="form-control" />
+                <label asp-for="ContactNumber1" class="control-label"></label>
+                <span asp-validation-for="ContactNumber1" class="text-danger"></span>
+            </div>
+            <div class="col-4 form-floating mb-3 p-2">
+                <input asp-for="ContactNumber2" class="form-control" />
+                <label asp-for="ContactNumber2" class="control-label"></label>
+                <span asp-validation-for="ContactNumber2" class="text-danger"></span>
+            </div>
+            </div>
+           
+           <div class="row">
+            <div class="col-4 form-floating mb-3 p-2">
+                <input asp-for="Email" class="form-control" />
+                <label asp-for="Email" class="control-label"></label>
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <div class="col-8 form-floating mb-3 p-2">
+                <textarea asp-for="CompleteAddress" class="form-control"></textarea>
+                <label asp-for="CompleteAddress" class="control-label"></label>
+                <span asp-validation-for="CompleteAddress" class="text-danger"></span>
+            </div>
+           </div>
+            
+            <div class="row">
+            <div class="col-6 form-floating mb-3 p-2">
+                <input asp-for="InsuranceNumber" class="form-control" />
+                <label asp-for="InsuranceNumber" class="control-label"></label>
+                <span asp-validation-for="InsuranceNumber" class="text-danger"></span>
+            </div>
+
+            <div class="col-6 form-floating mb-3 p-2">
+                <input asp-for="InsuranceCompany" class="form-control" />
+                <label asp-for="InsuranceCompany" class="control-label"></label>
+                <span asp-validation-for="InsuranceCompany" class="text-danger"></span>
+            </div>
+            </div>
+          
+           
+           
+
+            
+
+           
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="Status" /> @Html.DisplayNameFor(model => model.Status)
+                </label>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+

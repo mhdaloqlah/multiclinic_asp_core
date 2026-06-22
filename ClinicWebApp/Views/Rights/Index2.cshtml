@@ -1,0 +1,47 @@
+﻿@model IEnumerable<Rights>
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+<table class="table table-striped">
+    <tr>
+        <th>Screen</th>
+        <th>View</th>
+        <th>Add</th>
+        <th>Edit</th>
+        <th>Delete</th>
+        <th></th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <form method="POST" enctype="multipart/form-data" asp-action="changeRights">
+        <tr>
+            <th>
+                    @item.Screen <input type="hidden" name="RightId" value="@item.RightId" />
+                <input type="hidden" name="desginationID" value="@item.DesignationId" />
+            </th>
+            <td>
+                <input name="View" type="checkbox" value="True" class="form-check" @if(item.View){Write("checked");}>
+
+            </td>
+            <td>
+                <input name="Add" type="checkbox" value="True" class="form-check" @if(item.Add){Write("checked");}>
+            </td>
+
+            <td>
+                <input name="Edit" type="checkbox" value="True" class="form-check" @if(item.Edit){Write("checked");}>
+            </td>
+            <td>
+                <input name="Delete" type="checkbox" value="True" class="form-check" @if(item.Delete){Write("checked");}>
+            </td>
+            <td>
+                <input class="btn btn-success" value="save" type="submit">
+            </td>
+        </tr>
+        </form>
+    }
+
+</table>

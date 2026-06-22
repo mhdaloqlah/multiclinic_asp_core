@@ -1,0 +1,52 @@
+﻿@model IEnumerable<Designation>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+<h1>Index</h1>
+<p>
+    <a class="btn btn-primary" asp-action="Create">Create New</a>
+</p>
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">
+        <strong>Success ! </strong> @TempData["Message"]
+
+    </div>
+}
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.DesignationName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Status)
+            </th>
+           
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.DesignationName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Status)
+            </td>
+         
+            <td>
+                <a class="btn btn-success" asp-action="Edit" asp-route-id="@item.DesignationId">Edit</a> |
+                <a class="btn btn-info" asp-action="Details" asp-route-id="@item.DesignationId">Details</a> |
+                <a class="btn btn-danger" asp-action="Delete" asp-route-id="@item.DesignationId">Delete</a>
+                    <a class="btn btn-light" asp-controller="Rights" asp-action="Index" asp-route-designationId="@item.DesignationId">Rights</a>
+
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

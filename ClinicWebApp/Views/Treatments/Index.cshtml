@@ -1,0 +1,39 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+
+
+<table class="table table-striped">
+    <thead>
+		<tr><th>Doctor</th><th>Date</th><th>Time</th> <th></th></tr>
+	</thead>
+    <tbody>
+
+        @foreach (Treatment item in ViewBag.treatments)
+        {
+           <tr>
+               <td>
+                   @item.Appointment.User.FullName
+               </td>
+               <td>
+                <i class="bi bi-calendar-date"></i>   @item.Appointment.dateTimeFrom.ToShortDateString()
+               </td>
+               <td>
+                    <i class="bi bi-clock"></i>   @item.Appointment.dateTimeFrom.ToString("HH:mm")
+               </td>
+               <td>
+                  <a asp-action="TreatmentReport" asp-route-id="@item.TreatmentId"><i class="bi bi-printer"></i></a>
+
+                    <a asp-route-id="@item.TreatmentId" asp-action="Delete"> <i class="bi bi-trash"></i></a>
+               </td>
+           </tr>
+        }
+
+    </tbody>
+</table>
+

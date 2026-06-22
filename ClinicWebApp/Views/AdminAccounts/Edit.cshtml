@@ -1,0 +1,62 @@
+﻿@model AdminAccount
+
+@{
+    ViewData["Title"] = "Edit";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+<h1>Edit</h1>
+
+<h4>Admin Account</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="adminId" />
+            <div class="form-group">
+                <label asp-for="Complete_name" class="control-label"></label>
+                <input asp-for="Complete_name" class="form-control" />
+                <span asp-validation-for="Complete_name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Email" class="control-label"></label>
+                <input asp-for="Email" class="form-control" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Contact" class="control-label"></label>
+                <input asp-for="Contact" class="form-control" />
+                <span asp-validation-for="Contact" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Username" class="control-label"></label>
+                <input asp-for="Username" class="form-control" />
+                <span asp-validation-for="Username" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label hidden asp-for="Password" class="control-label"></label>
+                <input hidden asp-for="Password" class="form-control" />
+                <span hidden asp-validation-for="Password" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+               
+                <img width="100px" height="100px" src="~/images/@Model.Photo" />
+            </div>
+            <div class="form-group">
+                <label asp-for="ImageFile" class="control-label"></label>
+                <input asp-for="ImageFile" type="file" class="form-control" />
+                <span asp-validation-for="ImageFile" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <a asp-action="Index" class="btn btn-outline-primary">Back to List</a>
+|
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+</div>
+

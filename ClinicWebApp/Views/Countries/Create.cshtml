@@ -1,0 +1,81 @@
+﻿@model Country
+
+@{
+    ViewData["Title"] = "Create";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+<h1>Create</h1>
+
+<h4>Country</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Code" class="control-label"></label>
+                <input asp-for="Code" class="form-control" />
+                <span asp-validation-for="Code" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="NatCode" class="control-label"></label>
+                <input asp-for="NatCode" class="form-control" />
+                <span asp-validation-for="NatCode" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Edesc" class="control-label"></label>
+                <input asp-for="Edesc" class="form-control" />
+                <span asp-validation-for="Edesc" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Adesc" class="control-label"></label>
+                <input asp-for="Adesc" class="form-control" />
+                <span asp-validation-for="Adesc" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="EnatDesc" class="control-label"></label>
+                <input asp-for="EnatDesc" class="form-control" />
+                <span asp-validation-for="EnatDesc" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="AnatDesc" class="control-label"></label>
+                <input asp-for="AnatDesc" class="form-control" />
+                <span asp-validation-for="AnatDesc" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Gmt" class="control-label"></label>
+                <input asp-for="Gmt" class="form-control" />
+                <span asp-validation-for="Gmt" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Isocode" class="control-label"></label>
+                <input asp-for="Isocode" class="form-control" />
+                <span asp-validation-for="Isocode" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="TelecomCode" class="control-label"></label>
+                <input asp-for="TelecomCode" class="form-control" />
+                <span asp-validation-for="TelecomCode" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="VoiceFile" class="control-label"></label>
+                <input asp-for="VoiceFile" class="form-control" />
+                <span asp-validation-for="VoiceFile" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="Enabled" /> @Html.DisplayNameFor(model => model.Enabled)
+                </label>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+

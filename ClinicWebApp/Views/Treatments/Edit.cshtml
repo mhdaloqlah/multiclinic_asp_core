@@ -1,0 +1,38 @@
+﻿@model Treatment
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Edit Treatment";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+<form method="post" enctype="multipart/form-data" asp-action="Edit">
+    <input type="hidden" asp-for="patientId" name="patientId" />
+    <input type="hidden" asp-for="AppointmentId" name="appointmentId" />
+
+
+    <dl>
+        <dt>Patient Name</dt>
+        <dd>@Model.Appointment.Patient.FullName <a style="font-size:smaller;text-decoration:none" asp-action="Details" asp-route-id="@Model.patientId" asp-controller="Patients"><i class="bi bi-info-circle-fill"></i></a> </dd>
+
+        <dt>Appointment Date</dt>
+        <dd><i class="bi bi-calendar-date"></i> @Model.Appointment.dateTimeFrom.ToShortDateString()  <i class="bi bi-clock"></i> @Model.Appointment.dateTimeFrom.ToShortTimeString()</dd>
+    </dl>
+    <div class="form-floating mb-3">
+        <textarea asp-for=TreatmentDesc style="height:200px" rows="8" class="form-control" id="desc" name="TreatmentDesc" placeholder="Patient Description"></textarea>
+        <label for="desc">Patient Description</label>
+    </div>
+    <div class="form-floating mb-3">
+        Print Description?          <input type="checkbox" class="form-check-input" name="descPrint" value="yes" />
+
+    </div>
+    <div class="form-floating">
+        <textarea asp-for=TreetmentText style="height:200px" rows="8" class="form-control" id="treatment" name="TreetmentText" placeholder="Treatment"></textarea>
+        <label for="floatingPassword">Treatment</label>
+    </div>
+    <div style="margin-top:20px">
+        <input class="btn btn-primary" asp-route-id="@Model.TreatmentId" type="submit" value="Save" />
+    </div>
+
+</form>

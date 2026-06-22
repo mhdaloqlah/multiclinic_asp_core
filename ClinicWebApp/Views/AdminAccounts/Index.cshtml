@@ -1,0 +1,68 @@
+﻿@model IEnumerable<AdminAccount>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+
+
+<h1>Admin Accounts</h1>
+
+<p>
+   
+    <a class="btn btn-primary" asp-action="Create"><i class="bi bi-plus-circle"></i> &nbsp; Create New</a>
+</p>
+
+
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Complete_name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Email)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Contact)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Username)
+            </th>
+         
+            <th>
+                @Html.DisplayNameFor(model => model.Photo)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Complete_name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Email)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Contact)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Username)
+            </td>
+           
+            <td>
+                
+                    <img width="50px" height="50px" src="~/images/@Html.DisplayFor(modelItem => item.Photo)">
+            </td>
+            <td>
+                    <a class="btn btn-success" asp-action="Edit" asp-route-id="@item.adminId"><i class="bi bi-pencil-square"></i> &nbsp; Edit</a> |
+                    <a class="btn btn-danger" asp-action="Delete" asp-route-id="@item.adminId"><i class="bi bi-trash"></i> &nbsp; Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

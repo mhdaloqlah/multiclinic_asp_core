@@ -1,0 +1,119 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+	ViewData["Title"] = "Create";
+	Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+@if (ViewBag.message != null)
+{
+	<div class="alert alert-danger">
+		<strong>Wrong Entry ! </strong> @ViewBag.message
+
+	</div>
+}
+
+<form asp-action="create" method="post" enctype="multipart/form-data">
+	<table class="table table-hover">
+		<tr>
+			<th>Patient ID</th>
+			<td>
+				<input type="hidden" value="@ViewBag.patientId" name="patientID" />
+				<h4>@ViewBag.patientId</h4>
+			</td>
+		</tr>
+		<tr>
+			<th>Patient Name</th>
+			<td>
+				<input type="hidden" value="@ViewBag.patientName" name="patientName" />
+
+				<h4>@ViewBag.patientName</h4>
+			</td>
+		</tr>
+
+		<tr>
+			<th>Service</th>
+			<td>
+				<select style="width:200px" class="form-control-solid form-control-sm selectpicker" id="service" name="service" asp-items="ViewBag.service"></select>
+			</td>
+		</tr>
+		<tr>
+			<th>In / Out</th>
+			<td>
+				<select style="width:200px" class="form-control-solid form-control-sm selectpicker" name="InOut" asp-items="ViewBag.lstInOutPatient"></select>
+			</td>
+		</tr>
+
+		<tr>
+			<th>Room</th>
+			<td>
+				<select style="width:200px" class="form-control-solid form-control-sm selectpicker" name="Room" asp-items="ViewBag.lstRooms"></select>
+			</td>
+		</tr>
+
+		<tr>
+			<th>Doctor</th>
+			<td>
+				<select style="width:200px" class="form-control-solid form-control-sm selectpicker" name="Doctor" asp-items="ViewBag.doctors"></select>
+			</td>
+		</tr>
+
+		<tr>
+			<th>From</th>
+			<td>
+				<input class="form-control-sm" type="date" name="AppointmentDate" /> <span>-</span>
+		<!--	<select class="form-control-sm" name="TimeFrom" asp-items="ViewBag.time"></select> To
+				<select class="form-control-sm" name="TimeTo" asp-items="ViewBag.timeTo"></select>
+					-->
+				<input type="time" name="dateTimeFrom" class="form-control-sm" /> 
+				<!-- <select name="dateTimeTo" class="form-control-sm" asp-items="ViewBag.timeMinutes"></select> -->
+			</td>
+		</tr>
+
+		<tr>
+			<th>Type</th>
+			<td>
+				<select style="width:200px" class="form-control-solid form-control-sm selectpicker" name="Type" asp-items="ViewBag.lstType"></select>
+			</td>
+		</tr>
+
+		<tr>
+			<th>Status</th>
+			<td>
+				<select style="width:200px" class="form-control-solid form-control-sm selectpicker" name="Status" asp-items="ViewBag.lstStatus"></select>
+			</td>
+		</tr>
+
+		<tr>
+			<th>Emergency Type</th>
+			<td>
+				<select style="width:200px" class="form-control-solid form-control-sm selectpicker" asp-items="ViewBag.lstEmergencyType" name="EmergencyType"></select>
+			</td>
+		</tr>
+
+			<tr>
+			<th>Ellegibilty</th>
+			<td>
+				<input type="number" min="0" max="60" value="0" class="form-control-sm" name="Ellegibilty" />
+			</td>
+		</tr>
+
+		<tr>
+			<th>Reason of visiting</th>
+			<td>
+				<textarea name="reasonVisting" class="form-control"></textarea>
+			</td>
+		</tr>
+
+		
+
+		
+		<tr>
+			<td colspan="2">
+				<input type="submit" value="Reserve" class="btn btn-primary" />
+			</td>
+		</tr>
+	</table>
+
+</form>
+

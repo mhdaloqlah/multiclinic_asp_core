@@ -1,0 +1,17 @@
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\obj\Release\net7.0\Clinic.DataAccess.csproj.AssemblyReference.cache
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\obj\Release\net7.0\Clinic.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\obj\Release\net7.0\Clinic.DataAccess.AssemblyInfoInputs.cache
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\obj\Release\net7.0\Clinic.DataAccess.AssemblyInfo.cs
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\obj\Release\net7.0\Clinic.DataAccess.csproj.CoreCompileInputs.cache
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\bin\Release\net7.0\Clinic.DataAccess.deps.json
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\bin\Release\net7.0\Clinic.DataAccess.runtimeconfig.json
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\bin\Release\net7.0\Clinic.DataAccess.dll
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\bin\Release\net7.0\Clinic.DataAccess.pdb
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\bin\Release\net7.0\Clinic.Models.dll
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\bin\Release\net7.0\Clinic.Models.pdb
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\obj\Release\net7.0\Clinic.DataAccess.csproj.CopyComplete
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\obj\Release\net7.0\Clinic.DataAccess.dll
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\obj\Release\net7.0\refint\Clinic.DataAccess.dll
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\obj\Release\net7.0\Clinic.DataAccess.pdb
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\obj\Release\net7.0\Clinic.DataAccess.genruntimeconfig.cache
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.DataAccess\obj\Release\net7.0\ref\Clinic.DataAccess.dll

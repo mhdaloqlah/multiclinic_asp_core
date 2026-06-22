@@ -1,0 +1,39 @@
+﻿
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "DailyAppointment";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+<form method="post" enctype="multipart/form-data" asp-action="Create">
+    <input type="hidden" value="@ViewBag.patientID" name="patientId" />
+    <input type="hidden" value="@ViewBag.appointmentID" name="appointmentId" />
+
+
+<dl>
+    <dt>Patient Name</dt>
+        <dd>@ViewBag.patientName <a style="font-size:smaller;text-decoration:none" asp-action="Details" asp-route-id="@ViewBag.patientID" asp-controller="Patients"><i class="bi bi-info-circle-fill"></i></a> </dd>
+
+    <dt>Appointment Date</dt>
+        <dd><i class="bi bi-calendar-date"></i> @ViewBag.treatmentDate  <i class="bi bi-clock"></i> @ViewBag.treatrmentTime</dd>
+</dl>
+    <div class="form-floating mb-3">
+        <textarea style="height:200px" rows="8" class="form-control" id="desc" name="desc" placeholder="Patient Description"></textarea>
+        <label for="desc">Patient Description</label>
+    </div>
+    <div class="form-floating mb-3">
+        Print Description?          <input type="checkbox" class="form-check-input" name="descPrint" value="yes" />
+
+    </div>
+    <div class="form-floating">
+        <textarea style="height:200px" rows="8" class="form-control" id="treatment" name="treatment" placeholder="Treatment"></textarea>
+        <label for="floatingPassword">Treatment</label>
+    </div>
+    
+    <div style="margin-top:20px">
+        <input class="btn btn-primary" type="submit" value="Create Treatment" />
+    </div>
+    
+</form>

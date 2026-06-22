@@ -1,0 +1,96 @@
+﻿@model IEnumerable<Country>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Code)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NatCode)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Edesc)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Adesc)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.EnatDesc)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.AnatDesc)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Gmt)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Isocode)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TelecomCode)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.VoiceFile)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Enabled)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Code)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.NatCode)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Edesc)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Adesc)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EnatDesc)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.AnatDesc)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Gmt)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Isocode)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TelecomCode)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.VoiceFile)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Enabled)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.CountryId">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.CountryId">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.CountryId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

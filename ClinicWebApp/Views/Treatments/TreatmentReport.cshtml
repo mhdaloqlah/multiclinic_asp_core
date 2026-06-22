@@ -1,0 +1,76 @@
+﻿@model Treatment
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Treatment Report";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+<div class="container">
+
+    
+     <div class="row">
+        <div class="col-12">
+            <img src="~/images/@ViewBag.clinicImg" style="width:100px;height:100px;" class="rounded mx-auto d-block" />
+        </div>
+       
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <h3 style="text-align:left"><strong>Clinic Center:</strong> @ViewBag.ClinicName</h3>
+        </div>
+        <hr width="80%" color="black" />
+
+    </div>
+
+    <div class="row">
+        <div class="col-2">
+            <strong>Doctor Name:</strong>
+        </div>
+        <div class="col-10">
+            DR. @ViewBag.doctorname
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-2">
+			<strong>Treatment Date:</strong>
+		</div>
+        <div class="col-10">
+            @Model.Appointment.DateAppointment.ToShortDateString()
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-2">
+          <strong>
+          Patient Name:    
+          </strong>
+        </div>
+        <div class="col-6">
+            @Model.Appointment.Patient.FullName
+        </div>
+        <hr width="80%" />
+
+    </div>
+
+    <div class="row">
+        <div class="col-2">
+            <strong>Treatment:</strong>
+        </div>
+        <div class="col-10">
+            <p style="text-align:justify">
+                @Model.TreetmentText
+
+            </p>
+    </div>
+
+
+    <div class="row">
+        <div class="col-2">
+                <img src="~/images/@Model.Appointment.User.PhotoSignture" style="width:200px;height:150px;" class="rounded mx-auto d-block" />
+
+        </div>
+    </div>
+</div></div>

@@ -1,0 +1,145 @@
+﻿@using Microsoft.AspNetCore.Http
+@using Clinic.Utility
+@inject IHttpContextAccessor Accessor
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>@ViewData["Title"] - @SD.ProjectName </title>
+	<link rel="stylesheet" href="~/css/SiteTheme.css" />
+	<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" />
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.4/font/bootstrap-icons.css">
+</head>
+<body>
+	<header>
+		<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+			<div class="container-fluid">
+				<a class="navbar-brand" href="#">@Accessor.HttpContext.Session.GetString("clinicName") Clinic</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor01" aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+
+				@if (Accessor.HttpContext.Session.GetString("adminId") != null)
+				{
+					<div class="collapse navbar-collapse" id="navbarColor01">
+						<ul class="navbar-nav me-auto">
+
+
+							<li class="nav-item">
+								<img src="~/images/@Accessor.HttpContext.Session.GetString("photo")" alt="" style="width:50px;height:50px" class="img-fluid rounded-circle">
+
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" id="profile">
+									@Accessor.HttpContext.Session.GetString("completeName")
+
+								</a>
+
+
+							</li>
+							<li class="nav-item">
+								<a class="nav-link active" asp-action="Index" asp-controller="#">
+									Home
+									<span class="visually-hidden">(current)</span>
+								</a>
+							</li>
+
+							<li class="nav-item">
+
+								<a class="nav-link" asp-action="Index" asp-controller="Clinics">Clinics</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" asp-action="Index" asp-controller="AdminAccounts">Admin Accounts</a>
+							</li>
+							
+							<li class="nav-item">
+								<a class="nav-link" asp-action="logout" asp-controller="AdminAccounts">Logout</a>
+							</li>
+						</ul>
+					</div>
+				}
+
+				else if (Accessor.HttpContext.Session.GetString("userId") != null)
+				{
+					<div class="collapse navbar-collapse" id="navbarColor01">
+						<ul class="navbar-nav me-auto">
+							<li class="nav-item">
+								<img src="~/images/@Accessor.HttpContext.Session.GetString("photo")" alt="" style="width:50px;height:50px" class="img-fluid rounded-circle">
+
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" id="profile" asp-route-id="@Accessor.HttpContext.Session.GetString("userId")" asp-action="EditProfile" asp-controller="Users">
+									@Accessor.HttpContext.Session.GetString("completeName")
+
+								</a>
+
+
+							</li>
+							<li class="nav-item">
+								<a class="nav-link active" href="#">
+									Home
+									<span class="visually-hidden">(current)</span>
+								</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" asp-action="Index" asp-controller="Users">Users</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" asp-action="Search" asp-controller="Patients">Patients</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" asp-action="DailyAppointment" asp-controller="Appointments">Appointments</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" asp-action="DoctorTreatment" asp-controller="Treatments">Treatments</a>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Content Managment</a>
+								<div class="dropdown-menu">
+									<a class="dropdown-item" asp-action="Index" asp-controller="Departments">Departments</a>
+									<a class="dropdown-item" asp-action="Index" asp-controller="Designations">Designations</a>
+									<a class="dropdown-item" asp-action="Index" asp-controller="Rooms">Rooms</a>
+
+									<a class="dropdown-item" asp-action="Index" asp-controller="Services">Services</a>
+								</div>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" asp-action="logout" asp-controller="Users">Logout</a>
+							</li>
+						</ul>
+
+						<form method="get" asp-action="search" asp-controller="Patients">
+							<input name="search" id="search" class="form-control-sm" type="search" placeholder="Search For Patient">
+							<button class="btn btn-secondary my-2 my-sm-0" type="submit">Search</button>
+						</form>
+					</div>
+
+				}
+
+			</div>
+		</nav>
+
+</header>
+	<div class="container">
+		<main role="main" class="pb-3">
+			<partial name="_Notification"></partial>
+			<div class="border p-3 mt-4">
+				@RenderBody()
+
+			</div>
+
+		</main>
+	</div>
+
+	<footer class="footer text-muted">
+		<div class="container">
+			&copy; 2023 - Clinic APP - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+		</div>
+	</footer>
+	<script src="~/lib/jquery/dist/jquery.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+	<script src="~/js/site.js" asp-append-version="true"></script>
+	@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

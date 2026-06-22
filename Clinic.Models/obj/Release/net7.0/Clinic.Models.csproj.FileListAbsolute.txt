@@ -1,0 +1,12 @@
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\bin\Release\net7.0\Clinic.Models.deps.json
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\bin\Release\net7.0\Clinic.Models.dll
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\bin\Release\net7.0\Clinic.Models.pdb
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\obj\Release\net7.0\Clinic.Models.csproj.AssemblyReference.cache
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\obj\Release\net7.0\Clinic.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\obj\Release\net7.0\Clinic.Models.AssemblyInfoInputs.cache
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\obj\Release\net7.0\Clinic.Models.AssemblyInfo.cs
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\obj\Release\net7.0\Clinic.Models.csproj.CoreCompileInputs.cache
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\obj\Release\net7.0\Clinic.Models.dll
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\obj\Release\net7.0\refint\Clinic.Models.dll
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\obj\Release\net7.0\Clinic.Models.pdb
+C:\Web projects\Multi-Clinic App - Ntier\Clinic.Models\obj\Release\net7.0\ref\Clinic.Models.dll

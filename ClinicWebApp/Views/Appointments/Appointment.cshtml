@@ -1,0 +1,23 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+
+}
+
+
+<h1>Patient Name</h1>
+<h2>@ViewBag.patientName</h2>
+<h1>
+    Patient Id
+</h1>
+<h2>
+    @ViewBag.patientId
+</h2>
+<p>
+   Select a Doctor: <select class="form-control-lg" asp-items="ViewBag.doctors"></select>
+</p>
+<p>
+    Select a Date: <input class="form-control-lg" type="time" name="date" id="date" />
+</p>

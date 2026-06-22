@@ -1,0 +1,110 @@
+﻿@model IEnumerable<Appointment>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Patient)
+            </th>            
+            <th>
+                @Html.DisplayNameFor(model => model.InOut)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DateAppointment)
+            </th>
+           
+            <th>
+                @Html.DisplayNameFor(model => model.dateTimeFrom)
+            </th>
+          
+            <th>
+                @Html.DisplayNameFor(model => model.AppointmentType)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.EmergencyType)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Ellegibilty)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Status)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ReasonForVisiting)
+            </th>
+        
+            <th>
+                @Html.DisplayNameFor(model => model.User)
+            </th>
+           
+            <th>
+                @Html.DisplayNameFor(model => model.Service)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Room)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Patient.FullName )
+                </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.InOut)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DateAppointment)
+            </td>
+           
+            <td>
+                @Html.DisplayFor(modelItem => item.dateTimeFrom)
+            </td>
+            
+            <td>
+                @Html.DisplayFor(modelItem => item.AppointmentType)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EmergencyType)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Ellegibilty)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Status)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ReasonForVisiting)
+            </td>
+           
+            <td>
+                    @Html.DisplayFor(modelItem => item.User.FullName)
+            </td>
+           
+            <td>
+                @Html.DisplayFor(modelItem => item.Service.ServiceName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Room.RoomName)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.AppointmentId">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.AppointmentId">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.AppointmentId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,685 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\obj\\Release\\net7.0\\scopedcss\\projectbundle\\ClinicWebApp.bundle.scp.css",
+      "PackagePath": "staticwebassets\\ClinicWebApp.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\css\\MainStyle.css",
+      "PackagePath": "staticwebassets\\css\\MainStyle.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\css\\SiteTheme.css",
+      "PackagePath": "staticwebassets\\css\\SiteTheme.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\fonts\\Cairo-VariableFont_wght.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Cairo-VariableFont_wght.ttf"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\fonts\\static\\Cairo-Black.ttf",
+      "PackagePath": "staticwebassets\\fonts\\static\\Cairo-Black.ttf"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\fonts\\static\\Cairo-Bold.ttf",
+      "PackagePath": "staticwebassets\\fonts\\static\\Cairo-Bold.ttf"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\fonts\\static\\Cairo-ExtraBold.ttf",
+      "PackagePath": "staticwebassets\\fonts\\static\\Cairo-ExtraBold.ttf"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\fonts\\static\\Cairo-ExtraLight.ttf",
+      "PackagePath": "staticwebassets\\fonts\\static\\Cairo-ExtraLight.ttf"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\fonts\\static\\Cairo-Light.ttf",
+      "PackagePath": "staticwebassets\\fonts\\static\\Cairo-Light.ttf"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\fonts\\static\\Cairo-Medium.ttf",
+      "PackagePath": "staticwebassets\\fonts\\static\\Cairo-Medium.ttf"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\fonts\\static\\Cairo-Regular.ttf",
+      "PackagePath": "staticwebassets\\fonts\\static\\Cairo-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\fonts\\static\\Cairo-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\fonts\\static\\Cairo-SemiBold.ttf"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\images\\04c03cd3-9da5-4563-97f1-724b732a48a4_photo_٢٠٢٣-٠٣-٠٤_١٥-٠٨-١١.jpg",
+      "PackagePath": "staticwebassets\\images\\04c03cd3-9da5-4563-97f1-724b732a48a4_photo_٢٠٢٣-٠٣-٠٤_١٥-٠٨-١١.jpg"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\images\\5c1a70ce-7f50-4ae1-b965-59d91ad501eb_photo_٢٠٢٣-٠٣-٠٤_١٥-٠٨-١١.jpg",
+      "PackagePath": "staticwebassets\\images\\5c1a70ce-7f50-4ae1-b965-59d91ad501eb_photo_٢٠٢٣-٠٣-٠٤_١٥-٠٨-١١.jpg"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\images\\6fcb0fe1-f89d-498d-8a06-4b271228dd16_photo_٢٠٢٣-٠٣-٠٤_١٥-٠٨-١١.jpg",
+      "PackagePath": "staticwebassets\\images\\6fcb0fe1-f89d-498d-8a06-4b271228dd16_photo_٢٠٢٣-٠٣-٠٤_١٥-٠٨-١١.jpg"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\images\\9f521293-0bfe-44af-8079-b7233748e3d9_sign.jpg",
+      "PackagePath": "staticwebassets\\images\\9f521293-0bfe-44af-8079-b7233748e3d9_sign.jpg"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\images\\avatar5.png",
+      "PackagePath": "staticwebassets\\images\\avatar5.png"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\images\\clinic.png",
+      "PackagePath": "staticwebassets\\images\\clinic.png"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\images\\e1cc118e-bbbf-4a10-a095-5f4b766bd8c0_avatar5.png",
+      "PackagePath": "staticwebassets\\images\\e1cc118e-bbbf-4a10-a095-5f4b766bd8c0_avatar5.png"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\images\\home_background.jpg",
+      "PackagePath": "staticwebassets\\images\\home_background.jpg"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\images\\icons8-hospital-bed-100.png",
+      "PackagePath": "staticwebassets\\images\\icons8-hospital-bed-100.png"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\images\\img_back.jpg",
+      "PackagePath": "staticwebassets\\images\\img_back.jpg"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\js\\custome.js",
+      "PackagePath": "staticwebassets\\js\\custome.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\js\\main.js",
+      "PackagePath": "staticwebassets\\js\\main.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-theme.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\aos\\aos.css",
+      "PackagePath": "staticwebassets\\vendor\\aos\\aos.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\aos\\aos.js",
+      "PackagePath": "staticwebassets\\vendor\\aos\\aos.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap-icons\\bootstrap-icons.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap-icons\\bootstrap-icons.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap-icons\\bootstrap-icons.json",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap-icons\\bootstrap-icons.json"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap-icons\\fonts\\bootstrap-icons.woff2"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap-icons\\index.html",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap-icons\\index.html"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\bootstrap\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\vendor\\bootstrap\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\boxicons\\css\\animations.css",
+      "PackagePath": "staticwebassets\\vendor\\boxicons\\css\\animations.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\boxicons\\css\\boxicons.css",
+      "PackagePath": "staticwebassets\\vendor\\boxicons\\css\\boxicons.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\boxicons\\css\\boxicons.min.css",
+      "PackagePath": "staticwebassets\\vendor\\boxicons\\css\\boxicons.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\boxicons\\css\\transformations.css",
+      "PackagePath": "staticwebassets\\vendor\\boxicons\\css\\transformations.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\boxicons\\fonts\\boxicons.eot",
+      "PackagePath": "staticwebassets\\vendor\\boxicons\\fonts\\boxicons.eot"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\boxicons\\fonts\\boxicons.svg",
+      "PackagePath": "staticwebassets\\vendor\\boxicons\\fonts\\boxicons.svg"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\boxicons\\fonts\\boxicons.ttf",
+      "PackagePath": "staticwebassets\\vendor\\boxicons\\fonts\\boxicons.ttf"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\boxicons\\fonts\\boxicons.woff",
+      "PackagePath": "staticwebassets\\vendor\\boxicons\\fonts\\boxicons.woff"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\boxicons\\fonts\\boxicons.woff2",
+      "PackagePath": "staticwebassets\\vendor\\boxicons\\fonts\\boxicons.woff2"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\glightbox\\css\\glightbox.css",
+      "PackagePath": "staticwebassets\\vendor\\glightbox\\css\\glightbox.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\glightbox\\css\\glightbox.min.css",
+      "PackagePath": "staticwebassets\\vendor\\glightbox\\css\\glightbox.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\glightbox\\css\\plyr.css",
+      "PackagePath": "staticwebassets\\vendor\\glightbox\\css\\plyr.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\glightbox\\css\\plyr.min.css",
+      "PackagePath": "staticwebassets\\vendor\\glightbox\\css\\plyr.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\glightbox\\js\\glightbox.js",
+      "PackagePath": "staticwebassets\\vendor\\glightbox\\js\\glightbox.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\glightbox\\js\\glightbox.min.js",
+      "PackagePath": "staticwebassets\\vendor\\glightbox\\js\\glightbox.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\isotope-layout\\isotope.pkgd.js",
+      "PackagePath": "staticwebassets\\vendor\\isotope-layout\\isotope.pkgd.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\isotope-layout\\isotope.pkgd.min.js",
+      "PackagePath": "staticwebassets\\vendor\\isotope-layout\\isotope.pkgd.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\php-email-form\\validate.js",
+      "PackagePath": "staticwebassets\\vendor\\php-email-form\\validate.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\purecounter\\purecounter_vanilla.js",
+      "PackagePath": "staticwebassets\\vendor\\purecounter\\purecounter_vanilla.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\swiper\\swiper-bundle.min.css",
+      "PackagePath": "staticwebassets\\vendor\\swiper\\swiper-bundle.min.css"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\swiper\\swiper-bundle.min.js",
+      "PackagePath": "staticwebassets\\vendor\\swiper\\swiper-bundle.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\swiper\\swiper-bundle.min.js.map",
+      "PackagePath": "staticwebassets\\vendor\\swiper\\swiper-bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\typed.js\\typed.js",
+      "PackagePath": "staticwebassets\\vendor\\typed.js\\typed.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\typed.js\\typed.min.js",
+      "PackagePath": "staticwebassets\\vendor\\typed.js\\typed.min.js"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\typed.js\\typed.min.js.map",
+      "PackagePath": "staticwebassets\\vendor\\typed.js\\typed.min.js.map"
+    },
+    {
+      "Id": "C:\\Web projects\\Multi-Clinic App - Ntier\\ClinicWebApp\\wwwroot\\vendor\\waypoints\\noframework.waypoints.js",
+      "PackagePath": "staticwebassets\\vendor\\waypoints\\noframework.waypoints.js"
+    },
+    {
+      "Id": "obj\\Release\\net7.0\\staticwebassets\\msbuild.ClinicWebApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net7.0\\staticwebassets\\msbuild.build.ClinicWebApp.props",
+      "PackagePath": "build\\ClinicWebApp.props"
+    },
+    {
+      "Id": "obj\\Release\\net7.0\\staticwebassets\\msbuild.buildMultiTargeting.ClinicWebApp.props",
+      "PackagePath": "buildMultiTargeting\\ClinicWebApp.props"
+    },
+    {
+      "Id": "obj\\Release\\net7.0\\staticwebassets\\msbuild.buildTransitive.ClinicWebApp.props",
+      "PackagePath": "buildTransitive\\ClinicWebApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

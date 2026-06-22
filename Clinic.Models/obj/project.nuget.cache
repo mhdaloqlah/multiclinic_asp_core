@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "lJLkSa48eCBJDBRAIB0PKCzmmB8ZVdc4UZ6m40U5f+8kIUWZmXpgVuMGt7R/qYI+D8Q78YwjbZT88ZOYQwG6Dg==",
+  "success": true,
+  "projectFilePath": "C:\\Web projects\\Multi-Clinic App - Ntier\\Clinic.Models\\Clinic.Models.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mohammad\\.nuget\\packages\\microsoft.aspnetcore.http.features\\2.2.0\\microsoft.aspnetcore.http.features.2.2.0.nupkg.sha512",
+    "C:\\Users\\Mohammad\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\7.0.3\\microsoft.entityframeworkcore.abstractions.7.0.3.nupkg.sha512",
+    "C:\\Users\\Mohammad\\.nuget\\packages\\microsoft.extensions.primitives\\2.2.0\\microsoft.extensions.primitives.2.2.0.nupkg.sha512",
+    "C:\\Users\\Mohammad\\.nuget\\packages\\system.memory\\4.5.1\\system.memory.4.5.1.nupkg.sha512",
+    "C:\\Users\\Mohammad\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\4.5.1\\system.runtime.compilerservices.unsafe.4.5.1.nupkg.sha512"
+  ],
+  "logs": []
+}

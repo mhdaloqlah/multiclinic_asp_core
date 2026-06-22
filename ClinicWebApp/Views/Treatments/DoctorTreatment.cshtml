@@ -1,0 +1,41 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_layout_main.cshtml";
+}
+
+
+
+<table class="table table-striped">
+    <thead>
+        <tr><th>Patient</th><th>Date</th><th>Time</th> <th></th></tr>
+    </thead>
+    <tbody>
+
+        @foreach (Treatment item in ViewBag.treatments)
+        {
+            <tr>
+                <td>
+                    <a asp-action="Details" asp-controller="Patients" asp-route-id="@item.patientId">
+                    @item.Appointment.Patient.FullName
+                    </a>
+                </td>
+                <td>
+                    <i class="bi bi-calendar-date"></i>   @item.Appointment.dateTimeFrom.ToShortDateString()
+                </td>
+                <td>
+                    <i class="bi bi-clock"></i>   @item.Appointment.dateTimeFrom.ToString("HH:mm")
+                </td>
+                <td>
+                    <a asp-action="PatientTreatment" asp-route-fullname="@item.Appointment.Patient.FullName" asp-route-id="@item.patientId"><i class="bi bi-archive-fill"></i></a>
+                    <a asp-action="Delete" asp-route-id="@item.TreatmentId"> <i class="bi bi-trash"></i></a>
+                    <a asp-action="Edit" asp-controller="Treatments" asp-route-id=@item.TreatmentId><i class="bi bi-bandaid"></i></a>
+                    <a asp-action="TreatmentReport" asp-route-id="@item.TreatmentId"><i class="bi bi-printer"></i></a>
+                </td>
+            </tr>
+        }
+
+    </tbody>
+</table>
